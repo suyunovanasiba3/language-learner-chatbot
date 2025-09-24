@@ -1,0 +1,14 @@
+{
+  "greeting": {
+    "patterns": ["salom", "hello", "hi"],
+    "responses": ["Salom! Qandaysiz?", "Hello! How are you?"]
+  },
+  "thanks": {
+    "patterns": ["rahmat", "thank you", "thanks"],
+    "responses": ["Yaxshi! Rahmat!", "You're welcome!"]
+  },
+  "farewell": {
+    "patterns": ["xayr", "bye"],
+    "responses": ["Xayr! Ko'rishguncha!", "Goodbye!"]
+  }
+}
